@@ -1,22 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T15:07:53.093Z",
+  "generated_at": "2026-12-27T15:34:04.928Z",
   "source_url": "https://waterloomasjid.com/main/index.php/prayers",
   "days": [
-    {
-      "date": "2026-12-26",
-      "fajr": "06:28",
-      "sunrise": "07:54",
-      "dhuhr": "12:23",
-      "asr": "15:10",
-      "maghrib": "16:52",
-      "isha": "18:18",
-      "fajr_iqamah": "06:40",
-      "dhuhr_iqamah": "12:45",
-      "asr_iqamah": "15:30",
-      "maghrib_iqamah": "16:56",
-      "isha_iqamah": "19:30"
-    },
     {
       "date": "2026-12-27",
       "fajr": "06:28",
@@ -99,6 +85,20 @@
       "dhuhr_iqamah": "12:40",
       "asr_iqamah": "15:30",
       "maghrib_iqamah": "17:01",
+      "isha_iqamah": "19:30"
+    },
+    {
+      "date": "2027-01-02",
+      "fajr": "06:30",
+      "sunrise": "07:55",
+      "dhuhr": "12:27",
+      "asr": "15:16",
+      "maghrib": "16:58",
+      "isha": "18:24",
+      "fajr_iqamah": "06:40",
+      "dhuhr_iqamah": "12:45",
+      "asr_iqamah": "15:30",
+      "maghrib_iqamah": "17:02",
       "isha_iqamah": "19:30"
     }
   ]
